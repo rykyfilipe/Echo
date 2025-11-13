@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "echo",
+    "scheme": "echo",
     "slug": "echo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,7 +14,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ricardo.echo"      
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +23,12 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ricardo.echo"                
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": ["expo-router"]
   }
 }
